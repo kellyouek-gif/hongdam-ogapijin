@@ -10,7 +10,7 @@
  */
 
 // ※ 가격·배송비를 바꾸면 index.html 의 PRODUCTS / SHIP_FEE / FREE_MIN 도 같이 바꿔야 합니다.
-const PRICES = { '2L': 25000, '340': 5500 };
+const PRICES = { '2L': 25000, '340': 6000 };
 const SHIP_FEE = 3000;
 const FREE_MIN = 60000;
 const MAX_QTY = 20;
